@@ -1,203 +1,20 @@
-```blade
 @extends('layouts.app')
 
 @section('title', "About Us | L'Arikabel Hotel")
 
 @section('content')
 
-<style>
-    .about-page {
-        color: #263746;
-        background: #f8f7f3;
-    }
-
-    .about-hero {
-        background: linear-gradient(
-            rgba(15, 43, 63, 0.88),
-            rgba(15, 43, 63, 0.88)
-        ),
-        url('/images/hotel-hero.jpg');
-
-        background-size: cover;
-        background-position: center;
-        text-align: center;
-        padding: 100px 20px;
-        color: white;
-    }
-
-    .about-hero h1 {
-        font-family: 'Cormorant Garamond', serif;
-        font-size: 52px;
-        font-weight: 600;
-        margin-bottom: 12px;
-    }
-
-    .about-hero p {
-        font-size: 16px;
-        letter-spacing: 2px;
-        color: #e2c69e;
-    }
-
-    .about-container {
-        max-width: 1100px;
-        margin: auto;
-        padding: 70px 25px;
-    }
-
-    .section-label {
-        color: #b58b54;
-        text-transform: uppercase;
-        letter-spacing: 3px;
-        font-size: 13px;
-        font-weight: bold;
-        margin-bottom: 12px;
-    }
-
-    .section-title {
-        color: #183b56;
-        font-family: 'Cormorant Garamond', serif;
-        font-size: 38px;
-        margin-bottom: 20px;
-    }
-
-    .story-section {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 50px;
-        align-items: center;
-    }
-
-    .story-section img {
-        width: 100%;
-        height: 350px;
-        object-fit: cover;
-        border-radius: 8px;
-    }
-
-    .story-text p {
-        line-height: 1.9;
-        color: #66717a;
-        margin-bottom: 15px;
-    }
-
-    .mission-vision {
-        background: #183b56;
-        color: white;
-    }
-
-    .mission-grid {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 30px;
-    }
-
-    .mission-card {
-        padding: 35px;
-        border: 1px solid rgba(214, 173, 114, 0.5);
-        border-radius: 8px;
-    }
-
-    .mission-card h3 {
-        color: #e2c69e;
-        font-family: 'Cormorant Garamond', serif;
-        font-size: 30px;
-        margin-bottom: 15px;
-    }
-
-    .mission-card p {
-        color: #e3e8ec;
-        line-height: 1.8;
-    }
-
-    .values-section {
-        text-align: center;
-    }
-
-    .values-grid {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 22px;
-        margin-top: 35px;
-    }
-
-    .value-card {
-        background: white;
-        padding: 30px 22px;
-        border-radius: 8px;
-        border-bottom: 3px solid #d6ad72;
-        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
-    }
-
-    .value-card h3 {
-        color: #183b56;
-        font-family: 'Cormorant Garamond', serif;
-        font-size: 25px;
-        margin-bottom: 10px;
-    }
-
-    .value-card p {
-        color: #66717a;
-        line-height: 1.7;
-        font-size: 14px;
-    }
-
-    .about-cta {
-        background: #eae5dc;
-        text-align: center;
-        padding: 65px 20px;
-    }
-
-    .about-cta h2 {
-        color: #183b56;
-        font-family: 'Cormorant Garamond', serif;
-        font-size: 36px;
-        margin-bottom: 15px;
-    }
-
-    .about-cta p {
-        color: #66717a;
-        margin-bottom: 25px;
-    }
-
-    .about-button {
-        display: inline-block;
-        background: #183b56;
-        color: white;
-        text-decoration: none;
-        padding: 13px 30px;
-        border-radius: 4px;
-        transition: 0.3s;
-    }
-
-    .about-button:hover {
-        background: #b58b54;
-        color: white;
-    }
-
-    @media (max-width: 768px) {
-        .story-section,
-        .mission-grid {
-            grid-template-columns: 1fr;
-        }
-
-        .values-grid {
-            grid-template-columns: 1fr;
-        }
-
-        .about-hero h1 {
-            font-size: 40px;
-        }
-
-        .section-title {
-            font-size: 32px;
-        }
-    }
-</style>
-
 <div class="about-page">
 
     <!-- HERO SECTION -->
-    <section class="about-hero">
+    <section class="about-hero"
+        style="background-image:
+            linear-gradient(
+                rgba(15, 43, 63, 0.88),
+                rgba(15, 43, 63, 0.88)
+            ),
+            url('{{ asset("images/hotel-hero.jpg") }}');">
+
         <h1>About L'Arikabel Hotel</h1>
         <p>COMFORT • ELEGANCE • HOSPITALITY</p>
     </section>
@@ -361,4 +178,3 @@
 </div>
 
 @endsection
-```

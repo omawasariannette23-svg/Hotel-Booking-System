@@ -5,77 +5,6 @@
 
 @section('content')
 
-<style>
-    .details-container {
-        max-width: 1000px;
-        margin: 30px auto;
-        padding: 20px;
-    }
-
-    .details-card {
-        background: #fff;
-        border-radius: 12px;
-        overflow: hidden;
-        box-shadow: 0 5px 20px rgba(0,0,0,0.08);
-    }
-
-    .details-image {
-        width: 100%;
-        height: 450px;
-        object-fit: cover;
-        display: block;
-    }
-
-    .no-image {
-        height: 350px;
-        background: #e9e0d4;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        color: #806e5b;
-    }
-
-    .details-content {
-        padding: 30px;
-    }
-
-    .details-content h1 {
-        color: #4b382a;
-        font-family: Georgia, serif;
-    }
-
-    .details-content p {
-        color: #666;
-        margin: 12px 0;
-    }
-
-    .details-price {
-        color: #8b6b3f !important;
-        font-size: 25px;
-        font-weight: bold;
-    }
-
-    .details-actions {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 12px;
-        margin-top: 25px;
-    }
-
-    .reserve-button {
-        background: #8b6b3f;
-        color: white;
-        padding: 12px 22px;
-        border-radius: 5px;
-        text-decoration: none;
-    }
-
-    .back-button {
-        color: #765b35;
-        padding: 12px;
-    }
-</style>
-
 @php
     $checkIn = request()->query('check_in');
     $checkOut = request()->query('check_out');
@@ -172,3 +101,4 @@
 </div>
 
 @endsection
+    

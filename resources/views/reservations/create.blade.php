@@ -5,74 +5,6 @@
 
 @section('content')
 
-<style>
-    .reservation-container {
-        max-width: 700px;
-        margin: 30px auto;
-        padding: 30px;
-        background: white;
-        border-radius: 12px;
-        box-shadow: 0 4px 15px rgba(0,0,0,0.08);
-    }
-
-    .reservation-container h2 {
-        color: #4b382a;
-        font-family: Georgia, serif;
-        margin-bottom: 25px;
-    }
-
-    .reservation-field {
-        margin-bottom: 20px;
-    }
-
-    .reservation-field label {
-        display: block;
-        margin-bottom: 8px;
-        font-weight: bold;
-        color: #4b382a;
-    }
-
-    .reservation-field input,
-    .reservation-field select {
-        width: 100%;
-        padding: 12px;
-        border: 1px solid #cbbda9;
-        border-radius: 5px;
-        box-sizing: border-box;
-    }
-
-    .submit-button {
-        background: #8b6b3f;
-        color: white;
-        border: none;
-        padding: 13px 22px;
-        border-radius: 5px;
-        cursor: pointer;
-        font-size: 15px;
-    }
-
-    .back-link {
-        display: inline-block;
-        margin-bottom: 20px;
-        color: #765b35;
-    }
-
-    .success-message {
-        color: green;
-        background: #e7f3e8;
-        padding: 12px;
-        border-radius: 5px;
-    }
-
-    .error-message {
-        color: #b83232;
-        background: #f9e7e5;
-        padding: 12px 25px;
-        border-radius: 5px;
-        margin-bottom: 20px;
-    }
-</style>
-
 <div class="reservation-container">
 
     <a href="{{ route('user.dashboard') }}" class="back-link">
@@ -119,8 +51,7 @@
 
                     <option
                         value="{{ $room->id }}"
-                        {{ old('room_id', $selectedRoomId ?? request('room_id')) == $room->id ? 'selected' : '' }}
-                    >
+                        {{ old('room_id', $selectedRoomId ?? request('room_id')) == $room->id ? 'selected' : '' }}>
                         Room {{ $room->room_number }}
                         - {{ $room->room_class }}
                         - ₱{{ number_format($room->price_per_night, 2) }} per night

@@ -1,0 +1,482 @@
+
+/* LOGIN PAGE */
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #f4f7fa;
+    color: #243b53;
+}
+
+.login-container {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+}
+
+/* HOTEL PHOTO SECTION */
+
+.hotel-section {
+    flex: 1.1;
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: flex-end;
+    padding: 65px;
+    color: white;
+}
+
+.hotel-text h1 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 58px;
+    font-weight: 500;
+    margin-bottom: 15px;
+    line-height: 1.1;
+}
+
+.hotel-text p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #e5edf4;
+    max-width: 450px;
+}
+
+/* LOGIN FORM SECTION */
+
+.form-section {
+    flex: 0.9;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 45px;
+    background: #f4f7fa;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 420px;
+}
+
+/* HOTEL HEADER */
+
+.hotel-header {
+    text-align: center;
+    margin-bottom: 38px;
+}
+
+.hotel-logo {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 38px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #183b56;
+    text-decoration: none;
+}
+
+.hotel-tagline {
+    color: #b58b54;
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-top: 3px;
+}
+
+.hotel-icon {
+    text-align: center;
+    font-size: 35px;
+    color: #b58b54;
+    margin-bottom: 12px;
+}
+
+.login-box h2 {
+    text-align: center;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 36px;
+    color: #183b56;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #718394;
+    margin-bottom: 35px;
+    font-size: 14px;
+}
+
+/* LOGIN FORM FIELDS */
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 9px;
+    color: #29465d;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #cbd8e2;
+    border-radius: 8px;
+    background: #ffffff;
+    font-size: 14px;
+    outline: none;
+    transition: 0.2s;
+    font-family: Arial, sans-serif;
+}
+
+.form-group input:focus {
+    border-color: #183b56;
+    box-shadow: 0 0 0 3px rgba(24, 59, 86, 0.12);
+}
+
+/* LOGIN PASSWORD SHOW/HIDE */
+
+.password-wrapper {
+    position: relative;
+}
+
+.password-wrapper input {
+    padding-right: 65px;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #627d98;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.toggle-password:hover {
+    color: #183b56;
+}
+
+/* LOGIN BUTTON */
+
+.login-button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background: #183b56;
+    color: white;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+    margin-top: 5px;
+}
+
+.login-button:hover {
+    background: #102c42;
+}
+
+/* REGISTER LINK */
+
+.register-text {
+    text-align: center;
+    margin-top: 28px;
+    color: #718394;
+    font-size: 14px;
+}
+
+.register-text a {
+    color: #183b56;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.register-text a:hover {
+    color: #b58b54;
+    text-decoration: underline;
+}
+
+/* LOGIN MESSAGES */
+
+.message {
+    padding: 12px;
+    border-radius: 7px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.success-message {
+    background: #e5f2e9;
+    color: #356b45;
+}
+
+.error-message {
+    background: #f9e8e8;
+    color: #a33d35;
+}
+
+/* BACK TO HOMEPAGE */
+
+.home-link {
+    display: block;
+    text-align: center;
+    margin-top: 22px;
+    color: #829ab1;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.home-link:hover {
+    color: #183b56;
+}
+
+/* LOGIN RESPONSIVE DESIGN */
+
+@media (max-width: 800px) {
+    .hotel-section {
+        display: none;
+    }
+
+    .form-section {
+        flex: 1;
+        padding: 35px 22px;
+    }
+
+    .login-box h2 {
+        font-size: 32px;
+    }
+
+    .hotel-logo {
+        font-size: 34px;
+    }
+}
+
+/* REGISTRATION PAGE */
+
+body.register-page {
+    font-family: Arial, sans-serif;
+    background: #f0f4f8;
+    min-height: 100vh;
+    color: #243b53;
+}
+
+/* REGISTRATION HEADER */
+
+.register-page .page-header {
+    background: #183b56;
+    padding: 18px 6%;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.register-page .hotel-logo {
+    color: white;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 36px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-decoration: none;
+}
+
+.register-page .header-subtitle {
+    color: #d6ad72;
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-top: 3px;
+}
+
+/* REGISTRATION MAIN CONTENT */
+
+.register-page .main-content {
+    min-height: calc(100vh - 100px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 45px 15px;
+}
+
+.register-page .register-container {
+    width: 100%;
+    max-width: 480px;
+}
+
+.register-page .register-card {
+    background: white;
+    padding: 38px 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(24, 59, 86, 0.10);
+    border: 1px solid #d9e2ec;
+}
+
+.register-page .form-title {
+    color: #183b56;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.register-page .form-description {
+    color: #627d98;
+    font-size: 14px;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+/* REGISTRATION FORM FIELDS */
+
+.register-page .form-group {
+    margin-bottom: 17px;
+}
+
+.register-page .form-group label {
+    display: block;
+    color: #334e68;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+.register-page .form-group input {
+    width: 100%;
+    padding: 12px 13px;
+    border: 1px solid #bcccdc;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+    color: #243b53;
+    transition: 0.2s;
+}
+
+.register-page .form-group input:focus {
+    border-color: #183b56;
+    box-shadow: 0 0 0 3px rgba(24, 59, 86, 0.10);
+}
+
+.register-page .form-group input::placeholder {
+    color: #9fb3c8;
+}
+
+/* REGISTRATION PASSWORD SHOW/HIDE */
+
+.register-page .password-wrapper {
+    position: relative;
+}
+
+.register-page .password-wrapper input {
+    padding-right: 55px;
+}
+
+.register-page .toggle-password {
+    position: absolute;
+    right: 13px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #627d98;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.register-page .toggle-password:hover {
+    color: #183b56;
+}
+
+/* REGISTRATION VALIDATION ERRORS */
+
+.register-page .error-box {
+    background: #fff1f0;
+    border: 1px solid #f5c6cb;
+    color: #9b2c2c;
+    padding: 12px 15px;
+    border-radius: 7px;
+    margin-bottom: 20px;
+    font-size: 13px;
+}
+
+.register-page .error-box ul {
+    padding-left: 18px;
+}
+
+/* REGISTER BUTTON */
+
+.register-page .register-button {
+    width: 100%;
+    padding: 13px;
+    background: #183b56;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: 0.2s;
+}
+
+.register-page .register-button:hover {
+    background: #254f70;
+}
+
+/* LOGIN LINK */
+
+.register-page .login-link {
+    text-align: center;
+    margin-top: 23px;
+    color: #627d98;
+    font-size: 14px;
+}
+
+.register-page .login-link a {
+    color: #183b56;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.register-page .login-link a:hover {
+    color: #b58b54;
+    text-decoration: underline;
+}
+
+/* REGISTRATION FOOTER */
+
+.register-page .footer-text {
+    text-align: center;
+    color: #829ab1;
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+/* REGISTRATION RESPONSIVE DESIGN */
+
+@media (max-width: 500px) {
+    .register-page .register-card {
+        padding: 30px 22px;
+    }
+
+    .register-page .hotel-logo {
+        font-size: 30px;
+    }
+
+    .register-page .form-title {
+        font-size: 29px;
+    }
+
+    .register-page .main-content {
+        padding: 30px 15px;
+    }
+}

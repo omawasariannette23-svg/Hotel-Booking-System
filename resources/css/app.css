@@ -1,11 +1,266 @@
+
+/* IMPORTS */
+
 @import 'tailwindcss';
+
+@import './auth.css';
+@import './public.css';
+@import './reservations.css';
+@import './rooms.css';
+@import './admin.css';
+
+/* ========================================
+   TAILWIND SOURCE FILES
+======================================== */
 
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
 @source '../../storage/framework/views/*.php';
 @source '../**/*.blade.php';
 @source '../**/*.js';
 
+/* ========================================
+   THEME CONFIGURATION
+======================================== */
+
 @theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif,
+        'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+/* GLOBAL STYLES */
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/* HEADER */
+
+header {
+    background-color: #183b56;
+    color: white;
+    padding: 22px 40px;
+}
+
+.header-content {
+    max-width: 1500px;
+    margin: auto;
+}
+
+header h1 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 38px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+}
+
+/* NAVIGATION */
+
+nav {
+    background-color: #ffffff;
+    padding: 17px 40px;
+    border-bottom: 1px solid #d9e2ec;
+}
+
+.nav-content {
+    width: 100%;
+    max-width: 1500px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #183b56;
+    font-weight: 600;
+    font-size: 14px;
+    transition: 0.2s ease;
+}
+
+nav a:hover {
+    color: #d18b47;
+}
+
+/* MY ACCOUNT BUTTON */
+
+.account-menu {
+    position: relative;
+    margin-left: auto;
+}
+
+.account-button {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 9px 16px;
+    background-color: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    color: #183b56;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+    transition: 0.2s ease;
+}
+
+.account-button::-webkit-details-marker {
+    display: none;
+}
+
+.account-button:hover {
+    background-color: #f0f5f9;
+    border-color: #183b56;
+}
+
+.account-icon {
+    width: 19px;
+    height: 19px;
+}
+
+.dropdown-arrow {
+    font-size: 11px;
+    margin-left: 3px;
+}
+
+/* ACCOUNT DROPDOWN */
+
+.account-dropdown {
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    width: 250px;
+    background-color: white;
+    border: 1px solid #d9e2ec;
+    border-radius: 9px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+    padding: 17px;
+    z-index: 1000;
+}
+
+.account-info {
+    padding-bottom: 14px;
+    border-bottom: 1px solid #e5e7eb;
+    margin-bottom: 13px;
+}
+
+.account-name {
+    color: #183b56;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.account-email {
+    color: #64748b;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+    margin-bottom: 7px;
+}
+
+.account-role {
+    display: inline-block;
+    background-color: #eaf2f8;
+    color: #183b56;
+    padding: 4px 9px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+/* LOGOUT */
+
+.logout-form {
+    width: 100%;
+}
+
+.logout-button {
+    width: 100%;
+    background-color: white;
+    color: #b84040;
+    border: 1px solid #e5aaaa;
+    padding: 10px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.logout-button:hover {
+    background-color: #fff1f0;
+}
+
+/* MAIN CONTENT */
+
+main {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 25px;
+    min-height: 65vh;
+}
+
+main.wide-main {
+    max-width: 1600px;
+}
+
+.page-container {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #183b56;
+    color: #d9e2ec;
+    text-align: center;
+    padding: 22px;
+    font-size: 13px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 700px) {
+
+    header {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    nav {
+        padding: 15px 20px;
+    }
+
+    .nav-content {
+        gap: 18px;
+    }
+
+    .account-menu {
+        margin-left: 0;
+    }
+
+    main {
+        padding: 0 15px;
+    }
+
+    .page-container {
+        padding: 18px;
+    }
 }

@@ -1,0 +1,918 @@
+
+/* CUSTOMER RESERVATION FORM */
+
+.reservation-container {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.reservation-container h2 {
+    color: #4b382a;
+    font-family: Georgia, serif;
+    margin-bottom: 25px;
+}
+
+.reservation-container .reservation-field {
+    margin-bottom: 20px;
+}
+
+.reservation-container .reservation-field label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #4b382a;
+}
+
+.reservation-container .reservation-field input,
+.reservation-container .reservation-field select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbbda9;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.reservation-container .submit-button {
+    background: #8b6b3f;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.reservation-container .back-link {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #765b35;
+}
+
+.reservation-container .success-message {
+    color: green;
+    background: #e7f3e8;
+    padding: 12px;
+    border-radius: 5px;
+}
+
+.reservation-container .error-message {
+    color: #b83232;
+    background: #f9e7e5;
+    padding: 12px 25px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+/* MY RESERVATIONS */
+
+.my-reservations {
+    width: 100%;
+    color: #243b53;
+}
+
+.my-reservations .page-heading {
+    color: #183b56;
+    font-size: 29px;
+    margin-bottom: 8px;
+}
+
+.my-reservations .page-description {
+    color: #627d98;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.my-reservations .back-link {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #2874a6;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.my-reservations .back-link:hover {
+    text-decoration: underline;
+}
+
+.my-reservations .message {
+    padding: 14px 16px;
+    border-radius: 8px;
+    margin-bottom: 18px;
+    font-size: 15px;
+}
+
+.my-reservations .success-message {
+    background: #e5f5ec;
+    color: #216e45;
+}
+
+.my-reservations .error-message {
+    background: #fdeaea;
+    color: #a83232;
+}
+
+/* MY RESERVATIONS TABLE */
+
+.my-reservations .table-container {
+    width: 100%;
+    background: white;
+    border: 1px solid #d9e2ec;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(24, 59, 86, 0.06);
+}
+
+.my-reservations .reservation-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.my-reservations .reservation-table th {
+    background: #183b56;
+    color: white;
+    padding: 18px 12px;
+    text-align: left;
+    font-size: 16px;
+}
+
+.my-reservations .reservation-table td {
+    padding: 20px 12px;
+    border-bottom: 1px solid #e8eef3;
+    font-size: 15px;
+    vertical-align: middle;
+    overflow-wrap: anywhere;
+}
+
+.my-reservations .reservation-table tbody tr:hover {
+    background: #f4f8fb;
+}
+
+.my-reservations .reservation-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* RESERVATION DETAILS */
+
+.my-reservations .booking-reference {
+    color: #183b56;
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.my-reservations .room-number {
+    color: #183b56;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.my-reservations .date-info {
+    line-height: 1.9;
+}
+
+.my-reservations .date-label {
+    color: #829ab1;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.my-reservations .date-value {
+    color: #334e68;
+    font-size: 14px;
+}
+
+.my-reservations .muted {
+    color: #829ab1;
+    font-size: 13px;
+}
+
+.my-reservations .amount {
+    color: #183b56;
+    font-size: 16px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* CUSTOMER RESERVATION STATUS */
+
+.my-reservations .status {
+    display: inline-block;
+    padding: 9px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.my-reservations .status-pending {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.my-reservations .status-confirmed {
+    background: #dceeff;
+    color: #185a8d;
+}
+
+.my-reservations .status-checked-in {
+    background: #e5e0fa;
+    color: #58449a;
+}
+
+.my-reservations .status-completed {
+    background: #dff3e7;
+    color: #247044;
+}
+
+.my-reservations .status-cancelled {
+    background: #fce4e4;
+    color: #a83232;
+}
+
+/* MY RESERVATIONS EMPTY STATE */
+
+.my-reservations .empty-state {
+    background: white;
+    border: 1px solid #d9e2ec;
+    border-radius: 12px;
+    padding: 55px 20px;
+    text-align: center;
+}
+
+.my-reservations .empty-state h3 {
+    color: #183b56;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.my-reservations .empty-state p {
+    color: #627d98;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.my-reservations .browse-button {
+    display: inline-block;
+    background: #183b56;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 7px;
+    font-weight: 600;
+}
+
+.my-reservations .browse-button:hover {
+    background: #245777;
+}
+
+/* MY RESERVATIONS RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    .my-reservations .table-container {
+        overflow: visible;
+        border: none;
+        box-shadow: none;
+        background: transparent;
+    }
+
+    .my-reservations .reservation-table,
+    .my-reservations .reservation-table tbody,
+    .my-reservations .reservation-table tr,
+    .my-reservations .reservation-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .my-reservations .reservation-table thead {
+        display: none;
+    }
+
+    .my-reservations .reservation-table tbody tr {
+        background: white;
+        border: 1px solid #d9e2ec;
+        border-radius: 10px;
+        margin-bottom: 18px;
+        padding: 10px;
+    }
+
+    .my-reservations .reservation-table td {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 15px;
+        padding: 13px 5px;
+        border-bottom: 1px solid #edf1f5;
+        text-align: right;
+    }
+
+    .my-reservations .reservation-table td::before {
+        content: attr(data-label);
+        color: #183b56;
+        font-weight: 700;
+        text-align: left;
+        flex-shrink: 0;
+    }
+
+    .my-reservations .reservation-table td:last-child {
+        border-bottom: none;
+    }
+}
+
+/* STAFF RESERVATION HISTORY */
+
+.history-page {
+    color: #243b53;
+    width: 100%;
+}
+
+/* HISTORY HEADER */
+
+.history-page .page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.history-page .page-title {
+    color: #183b56;
+    font-size: 30px;
+    font-weight: 700;
+    margin: 0 0 6px;
+}
+
+.history-page .page-subtitle {
+    color: #627d98;
+    margin: 0;
+    font-size: 14px;
+}
+
+.history-page .back-link {
+    background: #183b56;
+    color: white;
+    padding: 11px 18px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.history-page .back-link:hover {
+    background: #254f70;
+    color: white;
+}
+
+/* HISTORY FILTERS */
+
+.history-page .filters-card,
+.history-page .table-card {
+    background: white;
+    border: 1px solid #d9e2ec;
+    border-radius: 10px;
+    margin-bottom: 22px;
+}
+
+.history-page .filters-card {
+    padding: 20px;
+}
+
+.history-page .filters-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #183b56;
+    margin: 0 0 15px;
+}
+
+.history-page .filter-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr auto auto;
+    gap: 12px;
+    align-items: end;
+}
+
+.history-page .filter-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #486581;
+}
+
+.history-page .filter-group input,
+.history-page .filter-group select {
+    width: 100%;
+    height: 42px;
+    padding: 8px 10px;
+    border: 1px solid #bcccdc;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #243b53;
+    background: white;
+}
+
+.history-page .filter-button,
+.history-page .reset-button {
+    height: 42px;
+    padding: 0 17px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    font-size: 14px;
+}
+
+.history-page .filter-button {
+    background: #183b56;
+    color: white;
+}
+
+.history-page .reset-button {
+    background: #e6edf3;
+    color: #334e68;
+}
+
+/* HISTORY TABLE */
+
+.history-page .table-card {
+    overflow: hidden;
+}
+
+.history-page .table-heading {
+    padding: 18px 20px;
+    border-bottom: 1px solid #d9e2ec;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.history-page .table-heading h2 {
+    font-size: 19px;
+    color: #183b56;
+    margin: 0;
+}
+
+.history-page .table-heading span {
+    color: #627d98;
+    font-size: 13px;
+}
+
+.history-page .table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.history-page .history-table {
+    width: 100%;
+    min-width: 950px;
+    border-collapse: collapse;
+}
+
+.history-page .history-table th {
+    background: #f0f4f8;
+    color: #334e68;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 15px 13px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.history-page .history-table td {
+    padding: 15px 13px;
+    border-top: 1px solid #e6edf3;
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+/* HISTORY DETAILS AND STATUS */
+
+.history-page .booking-reference {
+    color: #183b56;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.history-page .customer-name {
+    font-weight: 600;
+    color: #243b53;
+}
+
+.history-page .customer-email {
+    color: #829ab1;
+    font-size: 12px;
+    margin-top: 3px;
+}
+
+.history-page .status-badge {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.history-page .status-completed {
+    background: #d4edda;
+    color: #155724;
+}
+
+.history-page .status-cancelled {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+/* HISTORY EMPTY STATE AND PAGINATION */
+
+.history-page .empty-state {
+    text-align: center;
+    padding: 45px 20px;
+    color: #829ab1;
+    font-size: 15px;
+}
+
+.history-page .pagination-container {
+    padding: 18px 20px;
+    border-top: 1px solid #e6edf3;
+}
+
+.history-page .pagination-container nav {
+    display: flex;
+    justify-content: center;
+}
+
+/* HISTORY RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+    .history-page .filter-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .history-page .filter-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .history-page .page-title {
+        font-size: 25px;
+    }
+}
+
+/* STAFF MANAGE RESERVATIONS */
+
+.reservations-page {
+    color: #243b53;
+    width: 100%;
+}
+
+/* RESERVATIONS HEADER */
+
+.reservations-page .page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.reservations-page .page-title {
+    color: #183b56;
+    font-size: 30px;
+    font-weight: 700;
+    margin: 0 0 6px;
+}
+
+.reservations-page .page-subtitle {
+    color: #627d98;
+    margin: 0;
+    font-size: 14px;
+}
+
+.reservations-page .history-link {
+    display: inline-block;
+    background: #183b56;
+    color: white;
+    padding: 11px 18px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.reservations-page .history-link:hover {
+    background: #254f70;
+    color: white;
+}
+
+/* RESERVATION SUMMARY CARDS */
+
+.reservations-page .summary-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.reservations-page .summary-card {
+    background: white;
+    border: 1px solid #d9e2ec;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+}
+
+.reservations-page .summary-card p {
+    color: #627d98;
+    margin: 0 0 8px;
+    font-size: 14px;
+}
+
+.reservations-page .summary-card h2 {
+    color: #183b56;
+    font-size: 29px;
+    margin: 0;
+}
+
+/* RESERVATION FILTERS */
+
+.reservations-page .filters-card {
+    background: white;
+    border: 1px solid #d9e2ec;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 22px;
+}
+
+.reservations-page .filters-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #183b56;
+    margin: 0 0 15px;
+}
+
+.reservations-page .filter-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr auto auto;
+    gap: 12px;
+    align-items: end;
+}
+
+.reservations-page .filter-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #486581;
+}
+
+.reservations-page .filter-group input,
+.reservations-page .filter-group select {
+    width: 100%;
+    height: 42px;
+    padding: 8px 10px;
+    border: 1px solid #bcccdc;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #243b53;
+    background: white;
+}
+
+.reservations-page .filter-button,
+.reservations-page .reset-button {
+    height: 42px;
+    padding: 0 17px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    font-size: 14px;
+}
+
+.reservations-page .filter-button {
+    background: #183b56;
+    color: white;
+}
+
+.reservations-page .filter-button:hover {
+    background: #254f70;
+}
+
+.reservations-page .reset-button {
+    background: #e6edf3;
+    color: #334e68;
+}
+
+.reservations-page .reset-button:hover {
+    background: #d9e2ec;
+}
+
+/* MANAGE RESERVATIONS TABLE */
+
+.reservations-page .table-card {
+    background: white;
+    border: 1px solid #d9e2ec;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.reservations-page .table-heading {
+    padding: 18px 20px;
+    border-bottom: 1px solid #d9e2ec;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.reservations-page .table-heading h2 {
+    font-size: 19px;
+    color: #183b56;
+    margin: 0;
+}
+
+.reservations-page .table-heading span {
+    color: #627d98;
+    font-size: 13px;
+}
+
+.reservations-page .table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.reservations-page .reservations-table {
+    width: 100%;
+    min-width: 1050px;
+    border-collapse: collapse;
+}
+
+.reservations-page .reservations-table th {
+    background: #f0f4f8;
+    color: #334e68;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 15px 13px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.reservations-page .reservations-table td {
+    padding: 15px 13px;
+    border-top: 1px solid #e6edf3;
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+.reservations-page .reservations-table tr:hover td {
+    background: #f8fafc;
+}
+
+/* MANAGE RESERVATIONS DETAILS AND STATUS */
+
+.reservations-page .booking-reference {
+    color: #183b56;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.reservations-page .customer-name {
+    font-weight: 600;
+    color: #243b53;
+}
+
+.reservations-page .customer-email {
+    color: #829ab1;
+    font-size: 12px;
+    margin-top: 3px;
+}
+
+.reservations-page .status-badge {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.reservations-page .status-pending {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.reservations-page .status-confirmed {
+    background: #d1ecf1;
+    color: #0c5460;
+}
+
+.reservations-page .status-checked_in {
+    background: #d4edda;
+    color: #155724;
+}
+
+/* RESERVATION ACTION BUTTONS */
+
+.reservations-page .action-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    min-width: 150px;
+    align-items: center;
+}
+
+.reservations-page .action-button {
+    border: none;
+    border-radius: 5px;
+    padding: 7px 10px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    color: white;
+}
+
+.reservations-page .approve-button,
+.reservations-page .checkin-button {
+    background: #287a55;
+}
+
+.reservations-page .deny-button {
+    background: #b83b3b;
+}
+
+.reservations-page .checkout-button {
+    background: #315f86;
+}
+
+.reservations-page .action-button:hover {
+    opacity: 0.85;
+}
+
+.reservations-page .action-note {
+    color: #627d98;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* MANAGE RESERVATIONS EMPTY STATE AND PAGINATION */
+
+.reservations-page .empty-state {
+    text-align: center;
+    padding: 45px 20px;
+    color: #829ab1;
+    font-size: 15px;
+}
+
+.reservations-page .pagination-container {
+    padding: 18px 20px;
+    border-top: 1px solid #e6edf3;
+}
+
+.reservations-page .pagination-container nav {
+    display: flex;
+    justify-content: center;
+}
+
+/* MANAGE RESERVATIONS RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+    .reservations-page .filter-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .reservations-page .summary-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .reservations-page .summary-grid,
+    .reservations-page .filter-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .reservations-page .page-title {
+        font-size: 25px;
+    }
+}

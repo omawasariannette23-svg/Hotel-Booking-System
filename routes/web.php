@@ -4,6 +4,7 @@ use App\Http\Controllers\AuthController;
 use App\Http\Controllers\RoomController;
 use App\Http\Controllers\ReservationController;
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\AdminStaffController;
 
 
 /*
@@ -194,5 +195,34 @@ Route::middleware(['auth', 'role:staff,admin'])
         // Check Out
         Route::patch('/{id}/check-out', [ReservationController::class, 'checkOut'])
             ->name('checkout');
+
+    });
+
+    /*
+|--------------------------------------------------------------------------
+| ADMIN STAFF ACCOUNT MANAGEMENT
+|--------------------------------------------------------------------------
+*/
+
+Route::middleware(['auth', 'role:admin'])
+    ->prefix('admin/staff')
+    ->name('admin.staff.')
+    ->group(function () {
+
+        // View Staff Accounts
+        Route::get('/', [AdminStaffController::class, 'index'])
+            ->name('index');
+
+        // Add Staff Account Form
+        Route::get('/create', [AdminStaffController::class, 'create'])
+            ->name('create');
+
+        // Save Staff Account
+        Route::post('/', [AdminStaffController::class, 'store'])
+            ->name('store');
+
+        // Delete Staff Account
+        Route::delete('/{id}', [AdminStaffController::class, 'destroy'])
+            ->name('destroy');
 
     });

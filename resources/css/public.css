@@ -1,0 +1,398 @@
+
+/* PUBLIC HOMEPAGE */
+
+body.home-page {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #243b53;
+}
+
+/* NAVIGATION */
+
+.home-page .navbar {
+    background: #183b56;
+    min-height: 78px;
+    padding: 15px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.home-page .hotel-logo {
+    color: white;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 32px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-decoration: none;
+}
+
+.home-page .nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+    flex-wrap: wrap;
+    background: transparent;
+    padding: 0;
+    margin: 0;
+    border: none;
+}
+
+.home-page .nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.home-page .nav-links a:hover {
+    color: #d6ad72;
+}
+
+.home-page .nav-links .register-link {
+    background: #d6ad72;
+    color: #183b56;
+    padding: 11px 20px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.home-page .nav-links .register-link:hover {
+    background: #ffffff;
+}
+
+/* HERO SECTION */
+
+.home-page .hero {
+    min-height: 580px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 25px;
+    color: white;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.home-page .hero-content {
+    max-width: 800px;
+}
+
+.home-page .hero-subtitle {
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    font-size: 13px;
+    margin-bottom: 22px;
+}
+
+.home-page .hero h1 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(42px, 6vw, 72px);
+    font-weight: 500;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.home-page .hero-description {
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 0 auto 32px;
+}
+
+.home-page .hero-button {
+    display: inline-block;
+    background: #dceffa;
+    color: #183b56;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: 0.2s;
+}
+
+.home-page .hero-button:hover {
+    background: #d6ad72;
+}
+
+/* INTRODUCTION */
+
+.home-page .about-section {
+    padding: 85px 20px;
+    text-align: center;
+    max-width: 900px;
+    margin: auto;
+}
+
+.home-page .section-subtitle {
+    color: #b58b54;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.home-page .about-section h2 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 42px;
+    font-weight: 600;
+    color: #183b56;
+    margin-bottom: 22px;
+}
+
+.home-page .about-section p {
+    color: #6b7785;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* FOOTER */
+
+.home-page .footer {
+    background: #183b56;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 14px;
+}
+
+/* HOMEPAGE RESPONSIVE DESIGN */
+
+@media (max-width: 750px) {
+    .home-page .navbar {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .home-page .hotel-logo {
+        font-size: 29px;
+    }
+
+    .home-page .nav-links {
+        justify-content: center;
+        gap: 16px;
+    }
+
+    .home-page .hero {
+        min-height: 470px;
+    }
+
+    .home-page .hero h1 {
+        font-size: 42px;
+    }
+
+    .home-page .hero-description {
+        font-size: 15px;
+    }
+
+    .home-page .about-section {
+        padding: 60px 22px;
+    }
+
+    .home-page .about-section h2 {
+        font-size: 34px;
+    }
+}
+
+/* ABOUT US PAGE */
+
+.about-page {
+    color: #263746;
+    background: #f8f7f3;
+}
+
+/* ABOUT HERO SECTION */
+
+.about-page .about-hero {
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 100px 20px;
+    color: white;
+}
+
+.about-page .about-hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 52px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.about-page .about-hero p {
+    font-size: 16px;
+    letter-spacing: 2px;
+    color: #e2c69e;
+}
+
+/* ABOUT CONTENT */
+
+.about-page .about-container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 70px 25px;
+}
+
+.about-page .section-label {
+    color: #b58b54;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.about-page .section-title {
+    color: #183b56;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+/* STORY SECTION */
+
+.about-page .story-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.about-page .story-section img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.about-page .story-text p {
+    line-height: 1.9;
+    color: #66717a;
+    margin-bottom: 15px;
+}
+
+/* MISSION AND VISION */
+
+.about-page .mission-vision {
+    background: #183b56;
+    color: white;
+}
+
+.about-page .mission-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.about-page .mission-card {
+    padding: 35px;
+    border: 1px solid rgba(214, 173, 114, 0.5);
+    border-radius: 8px;
+}
+
+.about-page .mission-card h3 {
+    color: #e2c69e;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.about-page .mission-card p {
+    color: #e3e8ec;
+    line-height: 1.8;
+}
+
+/* CORE VALUES */
+
+.about-page .values-section {
+    text-align: center;
+}
+
+.about-page .values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.about-page .value-card {
+    background: white;
+    padding: 30px 22px;
+    border-radius: 8px;
+    border-bottom: 3px solid #d6ad72;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.about-page .value-card h3 {
+    color: #183b56;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.about-page .value-card p {
+    color: #66717a;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+/* ABOUT CALL TO ACTION */
+
+.about-page .about-cta {
+    background: #eae5dc;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.about-page .about-cta h2 {
+    color: #183b56;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.about-page .about-cta p {
+    color: #66717a;
+    margin-bottom: 25px;
+}
+
+.about-page .about-button {
+    display: inline-block;
+    background: #183b56;
+    color: white;
+    text-decoration: none;
+    padding: 13px 30px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.about-page .about-button:hover {
+    background: #b58b54;
+    color: white;
+}
+
+/* ABOUT US RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+    .about-page .story-section,
+    .about-page .mission-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-page .values-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-page .about-hero h1 {
+        font-size: 40px;
+    }
+
+    .about-page .section-title {
+        font-size: 32px;
+    }
+}

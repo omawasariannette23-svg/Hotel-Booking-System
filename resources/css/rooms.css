@@ -1,0 +1,428 @@
+
+/* AVAILABLE ROOMS */
+
+.rooms-page {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+.rooms-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.rooms-heading h1 {
+    color: #4b382a;
+    font-family: Georgia, serif;
+    font-size: 36px;
+}
+
+.rooms-heading p {
+    color: #777;
+}
+
+.search-panel {
+    background: #f7f1e8;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.search-panel h3 {
+    color: #4b382a;
+    margin-top: 0;
+}
+
+.search-fields {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: end;
+}
+
+.search-field {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.search-field input {
+    padding: 10px;
+    border: 1px solid #cbbda9;
+    border-radius: 5px;
+}
+
+.search-btn {
+    background: #8b6b3f;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.clear-link {
+    color: #765b35;
+    padding: 10px;
+}
+
+.dashboard-link {
+    display: inline-block;
+    color: #765b35;
+    margin-bottom: 20px;
+}
+
+.room-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.room-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    border: 1px solid #eee5d9;
+}
+
+.room-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.no-image {
+    background: #e9e0d4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #806e5b;
+}
+
+.rooms-page .no-image {
+    height: 220px;
+}
+
+.details-card .no-image {
+    height: 350px;
+}
+
+.room-info {
+    padding: 20px;
+}
+
+.room-info h2 {
+    color: #4b382a;
+    font-family: Georgia, serif;
+    margin-top: 0;
+}
+
+.room-info p {
+    color: #666;
+    margin: 9px 0;
+}
+
+.room-price {
+    color: #8b6b3f !important;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 15px !important;
+}
+
+.availability {
+    margin: 15px 0;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.available {
+    background: #e7f3e8;
+    color: #286b36;
+}
+
+.booked {
+    background: #f9e7e5;
+    color: #a12d25;
+}
+
+.not-searched {
+    background: #f2eee8;
+    color: #78654e;
+}
+
+.room-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.details-btn,
+.reserve-btn {
+    display: inline-block;
+    text-decoration: none;
+    padding: 10px 14px;
+    border-radius: 5px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.details-btn {
+    border: 1px solid #8b6b3f;
+    color: #765b35;
+}
+
+.reserve-btn {
+    background: #8b6b3f;
+    color: white;
+}
+
+.validation-errors {
+    color: #b83232;
+    margin-bottom: 20px;
+}
+
+.empty-rooms {
+    text-align: center;
+    padding: 35px;
+    color: #777;
+}
+
+/* AVAILABLE ROOMS RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+    .rooms-heading h1 {
+        font-size: 28px;
+    }
+
+    .search-fields {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .search-field input {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+/* ROOM DETAILS */
+
+.details-container {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.details-card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.details-image {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    display: block;
+}
+
+.details-content {
+    padding: 30px;
+}
+
+.details-content h1 {
+    color: #4b382a;
+    font-family: Georgia, serif;
+}
+
+.details-content p {
+    color: #666;
+    margin: 12px 0;
+}
+
+.details-price {
+    color: #8b6b3f !important;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.details-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.reserve-button {
+    background: #8b6b3f;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.back-button {
+    color: #765b35;
+    padding: 12px;
+}
+
+/* ADMIN AND STAFF DASHBOARDS */
+
+main.admin-dashboard-main,
+main.staff-dashboard-main {
+    background: #ffffff;
+    min-height: 100vh;
+}
+
+main.admin-dashboard-main .page-container,
+main.staff-dashboard-main .page-container {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 55px 30px;
+    background: #ffffff;
+    box-shadow: none;
+}
+
+.admin-dashboard,
+.staff-dashboard {
+    width: 100%;
+}
+
+/* DASHBOARD HEADING */
+
+:is(.admin-dashboard, .staff-dashboard) .dashboard-heading {
+    color: #183b56;
+    font-size: 38px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+:is(.admin-dashboard, .staff-dashboard) .dashboard-subtitle {
+    color: #617589;
+    font-size: 17px;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+:is(.admin-dashboard, .staff-dashboard) .heading-line {
+    width: 110px;
+    height: 5px;
+    background-color: #d6ad72;
+    margin-bottom: 40px;
+    border-radius: 5px;
+}
+
+:is(.admin-dashboard, .staff-dashboard) .section-heading {
+    color: #183b56;
+    font-size: 25px;
+    margin-bottom: 22px;
+}
+
+/* DASHBOARD CARDS */
+
+:is(.admin-dashboard, .staff-dashboard) .dashboard-list {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+:is(.admin-dashboard, .staff-dashboard) .dashboard-card {
+    position: relative;
+    min-height: 260px;
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    padding: 35px 40px;
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.16);
+    transition: transform 0.25s ease;
+}
+
+:is(.admin-dashboard, .staff-dashboard) .dashboard-card:hover {
+    transform: translateY(-4px);
+}
+
+/* CARD CONTENT */
+
+:is(.admin-dashboard, .staff-dashboard) .card-content {
+    position: relative;
+    z-index: 1;
+    max-width: 750px;
+    color: white;
+}
+
+:is(.admin-dashboard, .staff-dashboard) .card-content h4 {
+    font-size: 29px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+:is(.admin-dashboard, .staff-dashboard) .card-description {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 22px;
+    color: #f0f4f8;
+}
+
+/* DASHBOARD BUTTONS */
+
+:is(.admin-dashboard, .staff-dashboard) .dashboard-button {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #183b56;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: 700;
+    transition: 0.2s ease;
+}
+
+:is(.admin-dashboard, .staff-dashboard) .dashboard-button:hover {
+    background-color: #d6ad72;
+    color: #183b56;
+}
+
+/* DASHBOARD RESPONSIVE DESIGN */
+
+@media (max-width: 650px) {
+    main.admin-dashboard-main .page-container,
+    main.staff-dashboard-main .page-container {
+        padding: 35px 18px;
+    }
+
+    :is(.admin-dashboard, .staff-dashboard) .dashboard-heading {
+        font-size: 31px;
+    }
+
+    :is(.admin-dashboard, .staff-dashboard) .dashboard-subtitle {
+        font-size: 15px;
+    }
+
+    :is(.admin-dashboard, .staff-dashboard) .dashboard-card {
+        min-height: 240px;
+        padding: 25px;
+    }
+
+    :is(.admin-dashboard, .staff-dashboard) .card-content h4 {
+        font-size: 24px;
+    }
+
+    :is(.admin-dashboard, .staff-dashboard) .card-description {
+        font-size: 14px;
+    }
+
+    :is(.admin-dashboard, .staff-dashboard) .dashboard-button {
+        width: 100%;
+        text-align: center;
+    }
+}
