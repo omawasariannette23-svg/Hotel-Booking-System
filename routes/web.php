@@ -5,7 +5,7 @@ use App\Http\Controllers\RoomController;
 use App\Http\Controllers\ReservationController;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\AdminStaffController;
-
+use App\Http\Controllers\ChangePasswordController;
 
 /*
 |--------------------------------------------------------------------------
@@ -50,6 +50,24 @@ Route::post('/register', [AuthController::class, 'register'])
 Route::post('/logout', [AuthController::class, 'logout'])
     ->middleware('auth')
     ->name('logout');
+
+/*
+|--------------------------------------------------------------------------
+| ACCOUNT MANAGEMENT
+|--------------------------------------------------------------------------
+*/
+
+Route::middleware(['auth', 'role:user,staff,admin'])->group(function () {
+
+    // Display Change Password Form
+    Route::get('/my-account/change-password', [ChangePasswordController::class, 'edit'])
+        ->name('account.password.edit');
+
+    // Update Password
+    Route::put('/my-account/change-password', [ChangePasswordController::class, 'update'])
+        ->name('account.password.update');
+
+});
 
 
 /*

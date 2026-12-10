@@ -5,6 +5,7 @@ namespace App\Http\Controllers;
 use App\Models\User;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Hash;
+use Illuminate\Support\Facades\Auth;
 use Illuminate\Database\QueryException;
 
 class AdminStaffController extends Controller
@@ -56,8 +57,11 @@ class AdminStaffController extends Controller
         $staff = User::where('role', 'staff')
             ->findOrFail($id);
 
-        if ($staff->id === auth()->id()) {
-            return back()->with('error', 'You cannot delete your own account.');
+        if ($staff->id === Auth::id()) {
+            return back()->with(
+                'error',
+                'You cannot delete your own account.'
+            );
         }
 
         try {

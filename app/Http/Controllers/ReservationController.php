@@ -40,15 +40,29 @@ class ReservationController extends Controller
         return back()->with('success', 'Reservation cancelled successfully!');
     }
 
+
+
+    private function markExpiredReservationsAsNoShow()
+{
+    Reservation::where('booking_status', 'confirmed')
+        ->whereNull('actual_check_in')
+        ->whereDate('check_out', '<=', now()->toDateString())
+        ->update([
+            'booking_status' => 'no_show'
+        ]);
+}
+
     // Display active reservations with filters
     public function staffIndex(Request $request)
-    {
-        $query = Reservation::with(['user', 'room'])
-            ->whereIn('booking_status', [
-                'pending',
-                'confirmed',
-                'checked_in',
-            ]);
+{
+    $this->markExpiredReservationsAsNoShow();
+
+    $query = Reservation::with(['user', 'room'])
+        ->whereIn('booking_status', [
+            'pending',
+            'confirmed',
+            'checked_in',
+        ]);
 
         // Month filter
         if ($request->filled('month')) {
@@ -102,54 +116,64 @@ class ReservationController extends Controller
     }
 
     // Display reservation history
-    public function staffHistory(Request $request)
-    {
-        $query = Reservation::with(['user', 'room'])
-            ->whereIn('booking_status', [
-                'completed',
-                'cancelled',
-            ]);
 
-        // Month filter
-        if ($request->filled('month')) {
-            $query->whereMonth('check_in', $request->month);
-        }
+public function staffHistory(Request $request)
+{
+    // Automatically identify expired reservations
+    $this->markExpiredReservationsAsNoShow();
 
-        // Year filter
-        if ($request->filled('year')) {
-            $query->whereYear('check_in', $request->year);
-        }
+    $query = Reservation::with(['user', 'room'])
+        ->whereIn('booking_status', [
+            'completed',
+            'cancelled',
+            'no_show',
+        ]);
 
-        // Status filter
-        if ($request->filled('status')) {
-            $allowedStatuses = ['completed', 'cancelled'];
-
-            if (in_array($request->status, $allowedStatuses)) {
-                $query->where('booking_status', $request->status);
-            }
-        }
-
-        // Search filter
-        if ($request->filled('search')) {
-            $search = $request->search;
-
-            $query->where(function ($q) use ($search) {
-                $q->where('booking_reference', 'like', "%{$search}%")
-                    ->orWhereHas('user', function ($userQuery) use ($search) {
-                        $userQuery->where('first_name', 'like', "%{$search}%")
-                            ->orWhere('last_name', 'like', "%{$search}%")
-                            ->orWhere('email', 'like', "%{$search}%");
-                    });
-            });
-        }
-
-        $reservations = $query
-            ->latest()
-            ->paginate(15)
-            ->withQueryString();
-
-        return view('staff.reservations.history', compact('reservations'));
+    // Month filter
+    if ($request->filled('month')) {
+        $query->whereMonth('check_in', $request->month);
     }
+
+    // Year filter
+    if ($request->filled('year')) {
+        $query->whereYear('check_in', $request->year);
+    }
+
+    // Status filter
+    if ($request->filled('status')) {
+        $allowedStatuses = [
+            'completed',
+            'cancelled',
+            'no_show'
+        ];
+
+        if (in_array($request->status, $allowedStatuses)) {
+            $query->where('booking_status', $request->status);
+        }
+    }
+
+    // Search filter
+    if ($request->filled('search')) {
+        $search = $request->search;
+
+        $query->where(function ($q) use ($search) {
+            $q->where('booking_reference', 'like', "%{$search}%")
+                ->orWhereHas('user', function ($userQuery) use ($search) {
+                    $userQuery->where('first_name', 'like', "%{$search}%")
+                        ->orWhere('last_name', 'like', "%{$search}%")
+                        ->orWhere('email', 'like', "%{$search}%");
+                });
+        });
+    }
+
+    $reservations = $query
+        ->latest()
+        ->paginate(15)
+        ->withQueryString();
+
+    return view('staff.reservations.history', compact('reservations'));
+}
+
 
     // Approve a pending reservation
     public function confirm($id)
@@ -313,3 +337,6 @@ class ReservationController extends Controller
         return back()->with('success', 'Reservation request submitted successfully!');
     }
 }
+
+
+

@@ -264,3 +264,16 @@ footer {
         padding: 18px;
     }
 }
+
+.change-password-link {
+    display: block;
+    padding: 14px 0;
+    color: #183b56;
+    text-decoration: none;
+    font-weight: 600;
+    border-bottom: 1px solid #eee;
+}
+
+.change-password-link:hover {
+    color: #d6ad72;
+}
