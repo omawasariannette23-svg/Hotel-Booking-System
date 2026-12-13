@@ -916,3 +916,25 @@
         font-size: 25px;
     }
 }
+
+/* Cancel Reservation Button */
+.cancel-button {
+    background-color: #a94442;
+    color: #ffffff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.cancel-button:hover {
+    background-color: #873633;
+}
+
+.cancel-button:focus {
+    outline: 2px solid #a94442;
+    outline-offset: 2px;
+}

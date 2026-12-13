@@ -1,6 +1,6 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,7 +9,8 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
 
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
@@ -44,8 +45,7 @@
 
     <!-- HERO SECTION -->
 
-    <<section class="hero"
-    style="background-image:
+    <<section class="hero" style="background-image:
         linear-gradient(
             to bottom,
             rgba(15, 35, 52, 0.25),
@@ -75,37 +75,38 @@
 
         </div>
 
-    </section>
+        </section>
 
-    <!-- ABOUT SECTION -->
+        <!-- ABOUT SECTION -->
 
-    <section class="about-section" id="about">
+        <section class="about-section" id="about">
 
-        <p class="section-subtitle">
-            Discover L'Arikabel
-        </p>
+            <p class="section-subtitle">
+                Discover L'Arikabel
+            </p>
 
-        <h2>A Stay Worth Remembering</h2>
+            <h2>A Stay Worth Remembering</h2>
 
-        <p>
-            Whether you're traveling for relaxation or a special occasion,
-            L'Arikabel Hotel offers a welcoming place to rest, recharge,
-            and enjoy your stay. Experience comfort, convenience, and
-            thoughtful hospitality throughout your visit.
-        </p>
+            <p>
+                Whether you're traveling for relaxation or a special occasion,
+                L'Arikabel Hotel offers a welcoming place to rest, recharge,
+                and enjoy your stay. Experience comfort, convenience, and
+                thoughtful hospitality throughout your visit.
+            </p>
 
-    </section>
+        </section>
 
-    <!-- FOOTER -->
+        <!-- FOOTER -->
 
-    <footer class="footer" id="contact">
+        <footer class="footer" id="contact">
 
-        <p>
-            &copy; {{ date('Y') }} L'Arikabel Hotel.
-            All Rights Reserved.
-        </p>
+            <p>
+                &copy; {{ date('Y') }} L'Arikabel Hotel.
+                All Rights Reserved.
+            </p>
 
-    </footer>
+        </footer>
 
 </body>
+
 </html>

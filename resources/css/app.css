@@ -27,8 +27,9 @@
         'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
 }
 
-/* GLOBAL STYLES */
-
+/* ========================================
+   GLOBAL STYLES
+======================================== */
 
 * {
     box-sizing: border-box;
@@ -40,9 +41,16 @@ body {
     font-family: Arial, sans-serif;
     background-color: #f4f6f9;
     color: #333;
+
+    /* Sticky Footer Layout */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
-/* HEADER */
+/* ========================================
+   HEADER
+======================================== */
 
 header {
     background-color: #183b56;
@@ -62,7 +70,9 @@ header h1 {
     letter-spacing: 1.5px;
 }
 
-/* NAVIGATION */
+/* ========================================
+   NAVIGATION
+======================================== */
 
 nav {
     background-color: #ffffff;
@@ -92,7 +102,9 @@ nav a:hover {
     color: #d18b47;
 }
 
-/* MY ACCOUNT BUTTON */
+/* ========================================
+   MY ACCOUNT BUTTON
+======================================== */
 
 .account-menu {
     position: relative;
@@ -134,7 +146,9 @@ nav a:hover {
     margin-left: 3px;
 }
 
-/* ACCOUNT DROPDOWN */
+/* ========================================
+   ACCOUNT DROPDOWN
+======================================== */
 
 .account-dropdown {
     position: absolute;
@@ -180,7 +194,9 @@ nav a:hover {
     text-transform: capitalize;
 }
 
-/* LOGOUT */
+/* ========================================
+   LOGOUT
+======================================== */
 
 .logout-form {
     width: 100%;
@@ -202,13 +218,18 @@ nav a:hover {
     background-color: #fff1f0;
 }
 
-/* MAIN CONTENT */
+/* ========================================
+   MAIN CONTENT
+======================================== */
 
 main {
+    width: 100%;
     max-width: 1200px;
     margin: 30px auto;
     padding: 0 25px;
-    min-height: 65vh;
+
+    /* Allow main content to fill available space */
+    flex: 1 0 auto;
 }
 
 main.wide-main {
@@ -222,7 +243,9 @@ main.wide-main {
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
 }
 
-/* FOOTER */
+/* ========================================
+   FOOTER
+======================================== */
 
 footer {
     background-color: #183b56;
@@ -230,9 +253,16 @@ footer {
     text-align: center;
     padding: 22px;
     font-size: 13px;
+    width: 100%;
+
+    /* Keep footer at the bottom */
+    flex-shrink: 0;
+    margin-top: auto;
 }
 
-/* RESPONSIVE DESIGN */
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
 
 @media (max-width: 700px) {
 
@@ -264,6 +294,10 @@ footer {
         padding: 18px;
     }
 }
+
+/* ========================================
+   CHANGE PASSWORD LINK
+======================================== */
 
 .change-password-link {
     display: block;
